@@ -1,0 +1,13 @@
+{
+  "name": "adr-links",
+  "displayName": "ADR Links",
+  "description": "開いているファイルに関係するADRへのリンクを、ファイルの先頭とステータスバーに出す。ADR側にも、scopeのファイル・ディレクトリへのリンクを出す",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./src/extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [{ "command": "adrLinks.open", "title": "ADR Links: 関連するADRを開く" }]
+  }
+}
